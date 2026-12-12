@@ -6,12 +6,12 @@
       <stop offset="100%" stop-color="#0b1425"/>
     </linearGradient>
     <radialGradient id="glow" cx="80%" cy="-10%" r="70%">
-      <stop offset="0%" stop-color="#ff6a00" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#ff6a00" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#f7b500" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#f7b500" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="cone" x1="0" x2="0" y1="0" y2="1">
       <stop offset="0%" stop-color="#ffb300"/>
-      <stop offset="100%" stop-color="#ff6a00"/>
+      <stop offset="100%" stop-color="#f7b500"/>
     </linearGradient>
   </defs>
 
@@ -32,9 +32,9 @@
 
   <!-- Logo mark -->
   <g transform="translate(80, 72)">
-    <rect width="56" height="56" rx="14" fill="#ff6a00"/>
-    <path d="M28 8l14 44H14L28 8z" fill="#fff"/>
-    <path d="M28 20l7 23H21l7-23z" fill="#ff6a00"/>
+    <rect width="56" height="56" rx="14" fill="#f7b500"/>
+    <path d="M28 8l14 44H14L28 8z" fill="#0f2a44"/>
+    <path d="M28 20l7 23H21l7-23z" fill="#f7b500"/>
   </g>
 
   <!-- Brand name -->
@@ -44,7 +44,7 @@
 
   <!-- Headline -->
   <text x="80" y="240" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="58" font-weight="800" fill="#ffffff" letter-spacing="-0.5">Road-safety products</text>
-  <text x="80" y="310" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="58" font-weight="800" fill="#ff6a00" letter-spacing="-0.5">fast EU supply</text>
+  <text x="80" y="310" font-family="system-ui,-apple-system,Segoe UI,sans-serif" font-size="58" font-weight="800" fill="#f7b500" letter-spacing="-0.5">fast EU supply</text>
 
   <!-- Subheadline -->
   <text x="80" y="370" font-family="system-ui,sans-serif" font-size="24" fill="#94a3b8">Delineators · Cones · Speed Bumps · Line Marking · LED Warning</text>
@@ -64,8 +64,8 @@
     <text x="402" y="22" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#ffffff" text-anchor="middle">500+</text>
     <text x="402" y="38" font-family="system-ui,sans-serif" font-size="13" fill="#94a3b8" text-anchor="middle">SKUs</text>
     <!-- Chip 4 -->
-    <rect x="488" width="200" height="46" rx="23" fill="rgba(255,106,0,0.15)" stroke="#ff6a00" stroke-width="1.5"/>
-    <text x="588" y="30" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#ff6a00" text-anchor="middle">CE/EN Compliant</text>
+    <rect x="488" width="200" height="46" rx="23" fill="rgba(247,181,0,0.15)" stroke="#f7b500" stroke-width="1.5"/>
+    <text x="588" y="30" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#f7b500" text-anchor="middle">CE/EN Compliant</text>
   </g>
 
   <!-- Domain -->

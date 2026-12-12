@@ -44,9 +44,9 @@ export default function SiteHeader({ lang, paths = {}, active }) {
       <div className="container navbar">
         <a className="logo" href={`/${lang}/`} aria-label="FM Traffic, home">
           <svg width="34" height="34" viewBox="0 0 128 128" aria-hidden="true">
-            <rect width="128" height="128" rx="24" fill="#ff6a00" />
-            <path d="M64 16l28 88H36L64 16z" fill="#fff" />
-            <path d="M64 42l14 46H50l14-46z" fill="#ff6a00" />
+            <rect width="128" height="128" rx="24" fill="#f7b500" />
+            <path d="M64 16l28 88H36L64 16z" fill="#0f2a44" />
+            <path d="M64 42l14 46H50l14-46z" fill="#f7b500" />
           </svg>
           <span className="logo-text">
             <strong>FM Traffic</strong>

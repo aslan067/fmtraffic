@@ -32,7 +32,7 @@ fmtraffic/
 │   ├── nl.json                 # Dutch translations
 │   └── fr.json                 # French translations
 ├── public/
-│   └── favicon.svg             # Traffic cone SVG logo (orange #ff6a00)
+│   └── favicon.svg             # Traffic cone SVG logo (navy cone on traffic yellow #f7b500)
 ├── out/                        # Static build output (git-tracked, auto-generated)
 ├── .github/
 │   └── workflows/
@@ -125,7 +125,7 @@ Sub-page texts live in a `T` object in each page file; navigation labels in `NAV
 
 All styles are in `app/globals.css`. No component-scoped styles.
 
-Light corporate theme for European B2B buyers: white and light-gray sections, navy text, orange only as
+Light corporate theme for European B2B buyers: white and light-gray sections, navy text, traffic yellow only as
 the accent (buttons, rules, hazard stripe). System font stack only: no Google Fonts or other CDNs (GDPR).
 
 ### CSS Variables (defined on `:root`)
@@ -136,10 +136,10 @@ the accent (buttons, rules, hazard stripe). System font stack only: no Google Fo
 | `--navy` | `#0f2a44` | Headings, utility bar, footer, `.band-navy` |
 | `--text` / `--muted` | `#14243a` / `#52627a` | Body text / secondary text |
 | `--line` | `#dbe2ea` | Borders |
-| `--brand` / `--brand-dark` | `#ff6a00` / `#c24f00` | Orange accent / orange text on white (contrast) |
+| `--brand` / `--brand-dark` / `--brand-light` | `#f7b500` / `#8a6400` / `#fff6d6` | Traffic yellow (RAL 1023) accent / dark amber when yellow-family text is needed on white (5.4:1) / pale yellow note background |
 | `--max` | `1200px` | Max container width |
 
-Buttons use navy text on orange (white on `#ff6a00` fails contrast).
+Buttons use navy text on yellow. Never put yellow text or white text on yellow, or yellow text on white: all fail contrast. Text links and the active nav item are navy with a yellow underline; focus rings are navy, yellow on navy bands.
 
 ### Key CSS Classes
 
@@ -147,7 +147,7 @@ Buttons use navy text on orange (white on `#ff6a00` fails contrast).
 |-------|---------|
 | `.container` | Centered max-width wrapper |
 | `.band-alt`, `.band-navy`, `.page-head` | Full-width section backgrounds |
-| `.btn`, `.btn.secondary`, `.btn-sm` | Orange button, navy outline button, small header button |
+| `.btn`, `.btn.secondary`, `.btn-sm` | Yellow button, navy outline button, small header button |
 | `.hero`, `.hero-grid`, `.hero-collage` | Home hero with product photo collage |
 | `.trust` | Five-item fact strip under the hero |
 | `.cards`, `.card`, `.linkcard`, `.product` | Card grids |
@@ -155,7 +155,7 @@ Buttons use navy text on orange (white on `#ff6a00` fails contrast).
 | `.split`, `.page-hero`, `.why` | Two-column layouts |
 | `.form` | Quote form grid |
 | `.facts` | Definition list (company details, legal notice) |
-| `.hazard` | Orange/navy stripe above the footer |
+| `.hazard` | Yellow/navy stripe above the footer |
 
 ### Responsive Breakpoints
 
