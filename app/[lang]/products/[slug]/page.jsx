@@ -41,21 +41,23 @@ export default function CategoryPage({ params }) {
     '@type': 'BreadcrumbList',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: ui.home, item: `${HOST}/${lang}/` },
-      { '@type': 'ListItem', position: 2, name: t.name, item: `${HOST}/${lang}${path}` },
+      { '@type': 'ListItem', position: 2, name: ui.products, item: `${HOST}/${lang}/products/` },
+      { '@type': 'ListItem', position: 3, name: t.name, item: `${HOST}/${lang}${path}` },
     ],
   };
 
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <SiteHeader lang={lang} paths={paths} />
+      <SiteHeader lang={lang} paths={paths} active="products" />
 
       <main>
-        <section className="container page-hero">
+        <section className="page-head">
+          <div className="container page-hero">
           <div>
             <nav className="crumbs" aria-label="Breadcrumb">
               <a href={`/${lang}/`}>{ui.home}</a> <span aria-hidden="true">›</span>{' '}
-              <a href={`/${lang}/#products`}>{ui.products}</a>
+              <a href={`/${lang}/products/`}>{ui.products}</a>
             </nav>
             <h1>{t.name}</h1>
             <p className="lead">{t.intro}</p>
@@ -66,6 +68,7 @@ export default function CategoryPage({ params }) {
           </div>
           <div className="photo">
             <img src={`/products/${c.image}.webp`} alt={t.name} width="640" height="640" />
+          </div>
           </div>
         </section>
 
@@ -84,8 +87,8 @@ export default function CategoryPage({ params }) {
           <p className="muted">{ui.rangeNote}</p>
         </section>
 
-        <section className="container" aria-labelledby="ordering-title">
-          <div className="card why">
+        <section className="band-alt" aria-labelledby="ordering-title">
+          <div className="container why">
             <div>
               <h2 id="ordering-title">{ui.ordering}</h2>
               <ul className="list">
@@ -111,7 +114,7 @@ export default function CategoryPage({ params }) {
 
         <section className="container" aria-labelledby="other-title">
           <h2 id="other-title">{ui.otherCategories}</h2>
-          <div className="grid cards">
+          <div className="grid cards" style={{ marginTop: 18 }}>
             {CATEGORIES.filter((o) => o.slug !== slug).map((o) => (
               <a key={o.slug} className="card linkcard" href={`/${lang}/products/${o.slug}/`}>
                 <h3>{o[lang].name}</h3>

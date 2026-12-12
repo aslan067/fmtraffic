@@ -54,14 +54,25 @@ Germany is the priority market). Every text has en/de/nl/fr versions — keep th
 
 | Route | File |
 |-------|------|
+| `/{lang}/products/` | `app/[lang]/products/page.jsx` — overview of all 11 product lines |
 | `/{lang}/products/{slug}/` | `app/[lang]/products/[slug]/page.jsx` — 11 categories from `lib/catalog.js` |
-| `/{lang}/how-we-work/` | `app/[lang]/how-we-work/page.jsx` — ordering steps, EXW, Customs Union, CE, private label, FAQ |
-| `/{lang}/contact/` | `app/[lang]/contact/page.jsx` — quote checklist, prefilled mailto, WhatsApp |
+| `/{lang}/applications/` | `app/[lang]/applications/page.jsx` — segments from `lib/applications.js` |
+| `/{lang}/how-we-work/` | `app/[lang]/how-we-work/page.jsx` — texts in `lib/howWeWork.js` (steps also shown on the home page) |
+| `/{lang}/about/` | `app/[lang]/about/page.jsx` — company story, values, company details |
+| `/{lang}/contact/` | `app/[lang]/contact/page.jsx` — quote form (`components/QuoteForm.jsx`), direct contact |
+| `/{lang}/legal-notice/` | `app/[lang]/legal-notice/page.jsx` — Impressum, filled from `COMPANY` |
+| `/{lang}/privacy/` | `app/[lang]/privacy/page.jsx` — privacy notice (GDPR) |
 
 - Sub-pages restrict languages with `generateStaticParams` + `dynamicParams = false`, and set their own
   `alternates` (canonical + hreflang for all languages + x-default) via `pageAlternates()` in `lib/site.js`.
-- Shared header/footer: `components/SiteHeader.jsx`, `components/SiteFooter.jsx` (the language switcher
-  keeps the user on the same page when it exists in the target language).
+- Shared header/footer: `components/SiteHeader.jsx` (utility bar, main nav with `active` prop, quote button),
+  `components/SiteFooter.jsx` (four columns plus legal links). The language switcher keeps the user on the
+  same page via the `paths` prop (`pathsFor(path)` in `lib/site.js`). `components/CtaBand.jsx` is the closing
+  navy call-to-action band.
+- Company details: `COMPANY` in `lib/site.js`. Every field is `null` until the business confirms it, and
+  null fields are not rendered (legal notice, about, footer, privacy). Never fill them from other websites.
+- Quote form: `components/QuoteForm.jsx` has no backend. It builds a `mailto:` with the request filled in;
+  nothing is sent or stored by the site. Keep the privacy page in line if this ever changes.
 - Product photos: `public/products/*.webp` (max 640 px), taken from trafikgerecleri.com with permission.
   Do not use photos that show another brand's name.
 - `app/sitemap.js` builds `/sitemap.xml` from the catalogue (there is no `public/sitemap.xml`).
@@ -102,23 +113,11 @@ After `npm run build`, the `out/` directory is served. The site redirects `/` to
 
 ### Translation Files
 
-Each `locales/{lang}.json` has a flat key structure. Keys used in `app/[lang]/page.jsx`:
-
-| Key | Description |
-|-----|-------------|
-| `heroTitle` | Main headline (use `\n` for line breaks) |
-| `heroDesc` | Hero description paragraph |
-| `chips` | Array of 3 feature tag strings |
-| `kpi1`, `kpi1s` | KPI 1 value + label |
-| `kpi2`, `kpi2s` | KPI 2 value + label |
-| `kpi3`, `kpi3s` | KPI 3 value + label |
-| `productsTitle`, `productsDesc` | Products section header |
-| `bullets` | Array of key-fact strings shown in the "Why FM Traffic" block (no ✓ prefix; the icon is added in JSX) |
-| `cards` | Array of 5 objects: `{ title, desc }` — order must match the `ICONS` array in `page.jsx` (cone, speed bump, line marking, LED beacon, bollard) |
-| `contactUs`, `viewCatalog`, `whatsapp`, `email` | Button labels |
-| `whyTitle`, `whyDesc` | Differentiation section |
-| `ctaTitle` | Call-to-action headline |
-| `footerLine` | Copyright/footer text |
+Each `locales/{lang}.json` holds the home page texts (also the CTA band texts `ctaTitle` / `ctaText`):
+`eyebrow`, `heroTitle`, `heroDesc`, `quote`, `browse`, `trust` (5 × `[value, label]`), `productsTitle`,
+`productsDesc`, `viewRange`, `allProducts`, `appsTitle`, `appsDesc`, `appsLink`, `stepsLink`, `aboutEyebrow`,
+`aboutTitle`, `aboutText`, `aboutPoints`, `aboutLink`, `ctaTitle`, `ctaText`, `whatsapp`.
+Sub-page texts live in a `T` object in each page file; navigation labels in `NAV` in `lib/site.js`.
 
 ---
 
@@ -126,35 +125,41 @@ Each `locales/{lang}.json` has a flat key structure. Keys used in `app/[lang]/pa
 
 All styles are in `app/globals.css`. No component-scoped styles.
 
+Light corporate theme for European B2B buyers: white and light-gray sections, navy text, orange only as
+the accent (buttons, rules, hazard stripe). System font stack only: no Google Fonts or other CDNs (GDPR).
+
 ### CSS Variables (defined on `:root`)
 
 | Variable | Value | Usage |
 |----------|-------|-------|
-| `--bg` | `#0b1020` | Page background |
-| `--card` | `#0f172a` | Card/section background |
-| `--muted` | `#94a3b8` | Secondary text |
-| `--text` | `#e5e7eb` | Primary text |
-| `--brand` | `#ff6a00` | Primary orange accent |
-| `--brand-2` | `#ffb300` | Secondary orange |
-| `--ok` | `#22c55e` | Green accent |
+| `--bg` / `--bg-alt` | `#ffffff` / `#f3f5f8` | Page background / alternate sections (`.band-alt`) |
+| `--navy` | `#0f2a44` | Headings, utility bar, footer, `.band-navy` |
+| `--text` / `--muted` | `#14243a` / `#52627a` | Body text / secondary text |
+| `--line` | `#dbe2ea` | Borders |
+| `--brand` / `--brand-dark` | `#ff6a00` / `#c24f00` | Orange accent / orange text on white (contrast) |
 | `--max` | `1200px` | Max container width |
+
+Buttons use navy text on orange (white on `#ff6a00` fails contrast).
 
 ### Key CSS Classes
 
 | Class | Purpose |
 |-------|---------|
 | `.container` | Centered max-width wrapper |
-| `.btn` | Primary orange gradient button |
-| `.btn.secondary` | Outline/transparent button |
-| `.hero` | 2-column hero grid (1.1fr / 0.9fr) |
-| `.cards` | Auto-fit responsive card grid (min 220px) |
-| `.glass` | Glassmorphism KPI overlay |
-| `.pill` | Rounded language switcher / tag button |
-| `.float` | Floating animation (6s) on hero icon |
+| `.band-alt`, `.band-navy`, `.page-head` | Full-width section backgrounds |
+| `.btn`, `.btn.secondary`, `.btn-sm` | Orange button, navy outline button, small header button |
+| `.hero`, `.hero-grid`, `.hero-collage` | Home hero with product photo collage |
+| `.trust` | Five-item fact strip under the hero |
+| `.cards`, `.card`, `.linkcard`, `.product` | Card grids |
+| `.apps`, `.app-card`, `.tag` | Application blocks and product-line tags |
+| `.split`, `.page-hero`, `.why` | Two-column layouts |
+| `.form` | Quote form grid |
+| `.facts` | Definition list (company details, legal notice) |
+| `.hazard` | Orange/navy stripe above the footer |
 
-### Responsive Breakpoint
+### Responsive Breakpoints
 
-Single breakpoint at `960px` — below this, layouts stack vertically.
+`1060px` (nav moves to its own scrollable row), `900px` (two-column layouts stack), `600px` (phones).
 
 ---
 

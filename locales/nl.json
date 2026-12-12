@@ -1,55 +1,50 @@
 {
-  "heroTitle": "Verkeers­veiligheids­producten voor Europese afnemers, geleverd vanuit Turkije",
-  "heroDesc": "Flexibele afzetpalen, verkeerskegels, verkeersdrempels, wegmarkering en LED-waarschuwingslichten. Meer dan 500 CE-gecertificeerde artikelen, B2B-prijzen voor grote volumes en private label.",
-  "chips": [
-    "CE-gecertificeerd assortiment",
-    "Verzending vanuit Turkije",
-    "OEM / Private Label"
+  "eyebrow": "Leverancier van verkeersveiligheid · Istanbul, Turkije",
+  "heroTitle": "Verkeers­veiligheids­producten voor Europese projecten, geleverd vanuit Turkije",
+  "heroDesc": "Afzetpalen, verkeerskegels, verkeersdrempels, barrières, wegmarkering en waarschuwingslichten voor gemeenten, aannemers en distributeurs. Een CE-gecertificeerd assortiment van meer dan 500 artikelen, B2B-prijzen voor grote volumes en private label op aanvraag.",
+  "quote": "Offerte aanvragen",
+  "browse": "Producten bekijken",
+  "trust": [
+    [
+      "500+",
+      "Artikelen in het assortiment"
+    ],
+    [
+      "CE",
+      "Gecertificeerde producten"
+    ],
+    [
+      "99%",
+      "Levering op tijd"
+    ],
+    [
+      "A.TR",
+      "Douane-unie EU–Turkije"
+    ],
+    [
+      "OEM",
+      "Private label op aanvraag"
+    ]
   ],
-  "kpi1": "CE",
-  "kpi1s": "Gecertificeerde producten",
-  "kpi2": "99%",
-  "kpi2s": "Op tijd geleverd",
-  "kpi3": "500+",
-  "kpi3s": "Artikelen",
-  "productsTitle": "Belangrijkste productlijnen",
-  "productsDesc": "Onze meest gevraagde productgroepen. Specificaties en varianten op aanvraag.",
-  "bullets": [
-    "CE/EN-conforme producten met hoge UV- en slagbestendigheid.",
-    "Douane-unie EU–Turkije: geen invoerrechten op de meeste industriële goederen met een A.TR-certificaat.",
-    "99% van de leveringen op tijd.",
-    "B2B-prijzen en contractleveringen voor grote volumes.",
-    "Merkpersonalisatie: kleur, logo en verpakking.",
-    "CE-documentatie op aanvraag."
+  "productsTitle": "Ons assortiment",
+  "productsDesc": "Elf productlijnen voor wegwerkzaamheden, verkeersremming, parkeren en veiligheid op het terrein. Andere maten, kleuren en varianten op aanvraag.",
+  "viewRange": "Assortiment bekijken",
+  "allProducts": "Alle producten",
+  "appsTitle": "Producten per toepassing",
+  "appsDesc": "Vind de productlijnen die bij uw type project passen.",
+  "appsLink": "Alle toepassingen",
+  "stepsLink": "Zo werken wij in detail",
+  "aboutEyebrow": "Over FM Traffic",
+  "aboutTitle": "Een Turkse leverancier met focus op Europa",
+  "aboutText": "FM Traffic is het internationale merk van FM Trafik, een bedrijf in verkeersveiligheidsproducten gevestigd in Istanbul. Wij leveren gemeenten, aannemers en distributeurs een CE-gecertificeerd assortiment van meer dan 500 artikelen, leveren 99% van de bestellingen op tijd en bieden distributeurs private label.",
+  "aboutPoints": [
+    "CE-documentatie op aanvraag",
+    "Levering EXW Turkije",
+    "Invoer zonder invoerrechten voor de meeste industriële goederen met A.TR",
+    "Kleur, logo en verpakking volgens uw wensen"
   ],
-  "cards": [
-    {
-      "title": "Geleidebakens & Verkeerskegels",
-      "desc": "Hoogreflecterende folie, UV-bestendig, diverse voetopties."
-    },
-    {
-      "title": "Verkeersdrempels",
-      "desc": "Rubber- en TPU-modules, zware uitvoeringen met reflectoren."
-    },
-    {
-      "title": "Wegmarkering",
-      "desc": "Koud aan te brengen markeerverf en apparatuur."
-    },
-    {
-      "title": "LED-waarschuwing",
-      "desc": "LED-bakens, flitslichten en solar waarschuwingssystemen."
-    },
-    {
-      "title": "Parkeren & Barrières",
-      "desc": "Parkeerpalen, flexibele barrières en beschermingssystemen."
-    }
-  ],
-  "contactUs": "Neem contact op",
-  "viewCatalog": "Producten bekijken",
-  "whatsapp": "WhatsApp sturen",
-  "email": "E-mail sturen",
-  "whyTitle": "Waarom FM Traffic?",
-  "whyDesc": "FM Traffic is een leverancier van verkeersveiligheidsproducten, gevestigd in Turkije, voor gemeenten, aannemers en distributeurs. Wij combineren een CE-gecertificeerd assortiment van meer dan 500 artikelen, 99% tijdige leveringen en concurrerende B2B-prijzen voor grote volumes.",
-  "ctaTitle": "Klaar om te bestellen of een offerte aan te vragen?",
-  "footerLine": "© FM Traffic. Leverancier van verkeersveiligheidsproducten, gevestigd in Turkije."
+  "aboutLink": "Meer over ons",
+  "ctaTitle": "Plant u een project of vult u uw assortiment aan?",
+  "ctaText": "Stuur ons uw productlijst en aantallen. Wij antwoorden met B2B-prijzen en de levertijd voor uw bestelling.",
+  "whatsapp": "WhatsApp"
 }

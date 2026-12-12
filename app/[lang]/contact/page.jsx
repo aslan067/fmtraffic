@@ -1,6 +1,7 @@
 import SiteHeader from '../../../components/SiteHeader';
 import SiteFooter from '../../../components/SiteFooter';
-import { EMAIL, PAGE_LANGS, UI, WHATSAPP, pageAlternates } from '../../../lib/site';
+import QuoteForm from '../../../components/QuoteForm';
+import { EMAIL, PAGE_LANGS, UI, WHATSAPP, WHATSAPP_DISPLAY, pageAlternates } from '../../../lib/site';
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -12,7 +13,7 @@ const T = {
     title: 'Contact & Quote Request | FM Traffic',
     desc: 'Request a quote for road-safety equipment from FM Traffic by e-mail or WhatsApp. B2B pricing, CE-certified range, OEM / private label, EXW Türkiye.',
     h1: 'Request a quote',
-    lead: 'Send us your enquiry by e-mail or WhatsApp. The more of the details below you include, the faster we can send an accurate quote.',
+    lead: 'Fill in the form below, or write to us by e-mail or WhatsApp. The more details you include, the faster we can send an accurate quote.',
     checklistTitle: 'Please include',
     checklist: [
       'Products (name or link from this site) and quantities',
@@ -31,7 +32,7 @@ const T = {
     title: 'Kontakt & Angebotsanfrage | FM Traffic',
     desc: 'Fordern Sie per E-Mail oder WhatsApp ein Angebot für Verkehrssicherheitsprodukte bei FM Traffic an. B2B-Preise, CE-zertifiziertes Sortiment, OEM / Private Label, EXW Türkei.',
     h1: 'Angebot anfragen',
-    lead: 'Senden Sie uns Ihre Anfrage per E-Mail oder WhatsApp. Je mehr der folgenden Angaben Sie mitschicken, desto schneller erhalten Sie ein genaues Angebot.',
+    lead: 'Nutzen Sie das Formular oder schreiben Sie uns per E-Mail oder WhatsApp. Je mehr Angaben Sie mitschicken, desto schneller erhalten Sie ein genaues Angebot.',
     checklistTitle: 'Bitte angeben',
     checklist: [
       'Produkte (Bezeichnung oder Link von dieser Website) und Mengen',
@@ -50,7 +51,7 @@ const T = {
     "title": "Contact & offerteaanvraag | FM Traffic",
     "desc": "Vraag per e-mail of WhatsApp een offerte aan voor verkeersveiligheidsproducten bij FM Traffic. B2B-prijzen, CE-gecertificeerd assortiment, OEM / private label, EXW Turkije.",
     "h1": "Offerte aanvragen",
-    "lead": "Stuur ons uw aanvraag per e-mail of WhatsApp. Hoe meer van de onderstaande gegevens u meestuurt, hoe sneller u een nauwkeurige offerte ontvangt.",
+    "lead": "Vul het formulier in of schrijf ons per e-mail of WhatsApp. Hoe meer gegevens u meestuurt, hoe sneller u een nauwkeurige offerte ontvangt.",
     "checklistTitle": "Vermeld graag",
     "checklist": [
       "Producten (naam of link van deze website) en aantallen",
@@ -69,7 +70,7 @@ const T = {
     "title": "Contact & demande de devis | FM Traffic",
     "desc": "Demandez un devis pour des équipements de sécurité routière chez FM Traffic par e-mail ou WhatsApp. Tarifs B2B, gamme certifiée CE, OEM / marque privée, EXW Turquie.",
     "h1": "Demander un devis",
-    "lead": "Envoyez-nous votre demande par e-mail ou WhatsApp. Plus vous indiquez d’informations ci-dessous, plus vite vous recevrez un devis précis.",
+    "lead": "Remplissez le formulaire ou écrivez-nous par e-mail ou WhatsApp. Plus vous donnez d’informations, plus vite vous recevrez un devis précis.",
     "checklistTitle": "Merci d’indiquer",
     "checklist": [
       "Produits (nom ou lien de ce site) et quantités",
@@ -100,20 +101,30 @@ export default function Contact({ params }) {
 
   return (
     <>
-      <SiteHeader lang={lang} paths={paths} />
+      <SiteHeader lang={lang} paths={paths} active="contact" />
       <main>
-        <section className="container narrow">
-          <h1>{t.h1}</h1>
-          <p className="lead">{t.lead}</p>
-          <div className="cta">
-            <a className="btn" href={mail}>{t.email}</a>
-            <a className="btn secondary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">{t.whatsapp}</a>
+        <section className="page-head">
+          <div className="container narrow">
+            <h1>{t.h1}</h1>
+            <p className="lead">{t.lead}</p>
           </div>
         </section>
 
-        <section className="container narrow">
+        <section className="container split" style={{ alignItems: 'start' }}>
           <div className="card">
-            <h2>{t.checklistTitle}</h2>
+            <QuoteForm lang={lang} />
+          </div>
+          <aside>
+            <h2>{t.direct}</h2>
+            <p>
+              E-mail: <a className="textlink" href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
+              WhatsApp: <a className="textlink" href={WHATSAPP} target="_blank" rel="noopener noreferrer">{WHATSAPP_DISPLAY}</a>
+            </p>
+            <div className="cta">
+              <a className="btn secondary" href={mail}>{t.email}</a>
+              <a className="btn secondary" href={WHATSAPP} target="_blank" rel="noopener noreferrer">{t.whatsapp}</a>
+            </div>
+            <h2 style={{ fontSize: '1.15rem', marginTop: '1.8rem' }}>{t.checklistTitle}</h2>
             <ul className="list">
               {t.checklist.map((b, i) => (
                 <li key={i}>
@@ -124,15 +135,7 @@ export default function Contact({ params }) {
                 </li>
               ))}
             </ul>
-          </div>
-        </section>
-
-        <section className="container narrow">
-          <h2>{t.direct}</h2>
-          <p className="muted">
-            E-mail: <a className="textlink" href={`mailto:${EMAIL}`}>{EMAIL}</a><br />
-            WhatsApp: <a className="textlink" href={WHATSAPP} target="_blank" rel="noopener noreferrer">+90 545 488 83 81</a>
-          </p>
+          </aside>
         </section>
       </main>
       <SiteFooter lang={lang} footerLine={ui.footerLine} />

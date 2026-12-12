@@ -1,55 +1,50 @@
 {
-  "heroTitle": "Verkehrs­sicherheits­produkte für europäische Abnehmer, geliefert aus der Türkei",
-  "heroDesc": "Flexible Leitpfosten, Leitkegel, Bodenschwellen, Fahrbahnmarkierung und LED-Warnleuchten. Über 500 CE-zertifizierte Artikel, B2B-Preise für Großmengen und Private Label.",
-  "chips": [
-    "CE-zertifiziertes Sortiment",
-    "Versand aus der Türkei",
-    "OEM / Private Label"
+  "eyebrow": "Lieferant für Verkehrssicherheit · Istanbul, Türkei",
+  "heroTitle": "Verkehrs­sicherheits­produkte für europäische Projekte, geliefert aus der Türkei",
+  "heroDesc": "Leitpfosten, Leitkegel, Bodenschwellen, Absperrungen, Fahrbahnmarkierung und Warnleuchten für Kommunen, Bauunternehmen und Händler. Ein CE-zertifiziertes Sortiment mit über 500 Artikeln, B2B-Preise für Großmengen und Private Label auf Anfrage.",
+  "quote": "Angebot anfragen",
+  "browse": "Produkte ansehen",
+  "trust": [
+    [
+      "500+",
+      "Artikel im Sortiment"
+    ],
+    [
+      "CE",
+      "Zertifizierte Produkte"
+    ],
+    [
+      "99 %",
+      "Pünktliche Lieferung"
+    ],
+    [
+      "A.TR",
+      "Zollunion EU–Türkei"
+    ],
+    [
+      "OEM",
+      "Private Label auf Anfrage"
+    ]
   ],
-  "kpi1": "CE",
-  "kpi1s": "Zertifizierte Produkte",
-  "kpi2": "99%",
-  "kpi2s": "Pünktliche Lieferung",
-  "kpi3": "500+",
-  "kpi3s": "Artikel",
-  "productsTitle": "Wichtige Produktlinien",
-  "productsDesc": "Unsere gefragtesten Produktgruppen. Spezifikationen und Varianten auf Anfrage.",
-  "bullets": [
-    "CE/EN-konforme Produkte mit hoher UV- und Schlagfestigkeit.",
-    "Zollunion EU–Türkei: kein Zoll auf die meisten Industriewaren mit A.TR-Bescheinigung.",
-    "99 % pünktliche Lieferungen.",
-    "B2B-Preise und Rahmenverträge für Großmengen.",
-    "Marken-Customizing inkl. Farbe, Logo und Verpackung.",
-    "CE-Unterlagen auf Anfrage."
+  "productsTitle": "Unser Sortiment",
+  "productsDesc": "Elf Produktlinien für Baustellen, Verkehrsberuhigung, Parkflächen und Betriebssicherheit. Weitere Größen, Farben und Varianten auf Anfrage.",
+  "viewRange": "Sortiment ansehen",
+  "allProducts": "Alle Produkte",
+  "appsTitle": "Produkte nach Anwendung",
+  "appsDesc": "Finden Sie die Produktlinien für Ihre Art von Projekt.",
+  "appsLink": "Alle Anwendungen",
+  "stepsLink": "So arbeiten wir im Detail",
+  "aboutEyebrow": "Über FM Traffic",
+  "aboutTitle": "Ein Lieferant aus der Türkei mit Fokus auf Europa",
+  "aboutText": "FM Traffic ist die internationale Marke von FM Trafik, einem Unternehmen für Verkehrssicherheitsprodukte mit Sitz in Istanbul. Wir beliefern Kommunen, Bauunternehmen und Händler mit einem CE-zertifizierten Sortiment von über 500 Artikeln, liefern 99 % der Aufträge pünktlich und bieten Händlern Private Label an.",
+  "aboutPoints": [
+    "CE-Unterlagen auf Anfrage",
+    "Lieferung EXW Türkei",
+    "Zollfreie Einfuhr der meisten Industriewaren mit A.TR",
+    "Farbe, Logo und Verpackung nach Ihren Vorgaben"
   ],
-  "cards": [
-    {
-      "title": "Leitbaken & Verkehrskegel",
-      "desc": "Hochreflektierende Folie, UV-Beständigkeit, verschiedene Fußoptionen."
-    },
-    {
-      "title": "Temposchwellen",
-      "desc": "Gummi- und TPU-Module, schwere Ausführungen mit Reflektoren."
-    },
-    {
-      "title": "Fahrbahnmarkierung",
-      "desc": "Kalt aufzubringende Markierungsfarben und Geräte."
-    },
-    {
-      "title": "LED-Warnsysteme",
-      "desc": "LED-Baken, Blitzleuchten und Solar-Warnsysteme."
-    },
-    {
-      "title": "Parken & Barrieren",
-      "desc": "Poller, flexible Barrieren und Schutzsysteme."
-    }
-  ],
-  "contactUs": "Kontakt aufnehmen",
-  "viewCatalog": "Produkte ansehen",
-  "whatsapp": "WhatsApp schreiben",
-  "email": "E-Mail senden",
-  "whyTitle": "Warum FM Traffic?",
-  "whyDesc": "FM Traffic ist ein Lieferant für Verkehrssicherheitsprodukte mit Sitz in der Türkei und beliefert Kommunen, Bauunternehmen und Händler. Wir verbinden ein CE-zertifiziertes Sortiment von über 500 Artikeln, 99 % pünktliche Lieferungen und wettbewerbsfähige B2B-Preise für Großmengen.",
-  "ctaTitle": "Bereit zur Bestellung oder Anfrage?",
-  "footerLine": "© FM Traffic. Lieferant für Verkehrssicherheitsprodukte mit Sitz in der Türkei."
+  "aboutLink": "Mehr über uns",
+  "ctaTitle": "Planen Sie ein Projekt oder füllen Sie Ihr Sortiment auf?",
+  "ctaText": "Senden Sie uns Ihre Produktliste und Mengen. Wir antworten mit B2B-Preisen und der Lieferzeit für Ihren Auftrag.",
+  "whatsapp": "WhatsApp"
 }
