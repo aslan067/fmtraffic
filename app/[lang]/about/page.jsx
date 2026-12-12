@@ -133,7 +133,7 @@ export default function About({ params }) {
           <dl className="facts" style={{ marginTop: 16 }}>
             {COMPANY.legalName && (<><dt>{t.legalName}</dt><dd>{COMPANY.legalName}</dd></>)}
             <dt>{t.brand}</dt><dd>FM Traffic</dd>
-            {COMPANY.address ? (<><dt>{t.address}</dt><dd>{COMPANY.address}</dd></>) : (<><dt>{t.based}</dt><dd>{t.basedValue}</dd></>)}
+            {COMPANY.address ? (<><dt>{t.address}</dt><dd style={{ whiteSpace: 'pre-line' }}>{COMPANY.address}</dd></>) : (<><dt>{t.based}</dt><dd>{t.basedValue}</dd></>)}
             {COMPANY.phone && (<><dt>{t.phone}</dt><dd>{COMPANY.phone}</dd></>)}
             <dt>E-mail</dt><dd><a className="textlink" href={`mailto:${EMAIL}`}>{EMAIL}</a></dd>
             <dt>WhatsApp</dt><dd><a className="textlink" href={WHATSAPP} target="_blank" rel="noopener noreferrer">{WHATSAPP_DISPLAY}</a></dd>
