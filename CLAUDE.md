@@ -79,6 +79,10 @@ Germany is the priority market). Every text has en/de/nl/fr versions — keep th
   Do not use photos that show another brand's name.
 - `app/sitemap.js` builds `/sitemap.xml` from the catalogue (there is no `public/sitemap.xml`).
 - To add a category: add an entry to `CATEGORIES` in `lib/catalog.js` (en/de/nl/fr texts) and its image.
+- Category covers: `public/categories/<slug>.webp` (960×720, no text, so one file serves all languages).
+- After adding or changing product photos or categories, run `python3 scripts/make-images.py`
+  (Pillow + numpy). It puts every product photo on the same 640 px white square and rebuilds
+  the covers; pick a category's three cover products in `COVER_PICKS` in that script.
 
 ## Development Commands
 

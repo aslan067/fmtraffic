@@ -65,7 +65,7 @@ export default function Products({ params }) {
           <div className="container grid cards">
             {CATEGORIES.map((c) => (
               <a key={c.slug} className="card linkcard product" href={`/${lang}/products/${c.slug}/`}>
-                <img src={`/products/${c.image}.webp`} alt={c[lang].name} width="640" height="640" loading="lazy" />
+                <img className="cover" src={`/categories/${c.slug}.webp`} alt={c[lang].name} width="960" height="720" loading="lazy" />
                 <h2 style={{ fontSize: '1.1rem' }}>{c[lang].name}</h2>
                 <p className="muted" style={{ margin: 0 }}>{c[lang].short}</p>
                 <span className="more">{t.view} →</span>

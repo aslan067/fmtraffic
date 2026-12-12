@@ -108,7 +108,7 @@ export default function Page({ params }) {
             <div className="grid cards">
               {CATEGORIES.map((c) => (
                 <a key={c.slug} className="card linkcard product" href={`/${lang}/products/${c.slug}/`}>
-                  <img src={`/products/${c.image}.webp`} alt={c[lang].name} width="640" height="640" loading="lazy" />
+                  <img className="cover" src={`/categories/${c.slug}.webp`} alt={c[lang].name} width="960" height="720" loading="lazy" />
                   <h3>{c[lang].name}</h3>
                   <p>{c[lang].short}</p>
                   <span className="more">{t.viewRange} →</span>

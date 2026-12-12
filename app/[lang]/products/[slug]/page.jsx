@@ -23,7 +23,7 @@ export function generateMetadata({ params }) {
       title: t.title,
       description: t.desc,
       siteName: 'FM Traffic',
-      images: [{ url: `${HOST}/products/${c.image}.webp`, alt: t.name }],
+      images: [{ url: `${HOST}/categories/${c.slug}.webp`, width: 960, height: 720, alt: t.name }],
     },
   };
 }
@@ -67,7 +67,7 @@ export default function CategoryPage({ params }) {
             </div>
           </div>
           <div className="photo">
-            <img src={`/products/${c.image}.webp`} alt={t.name} width="640" height="640" />
+            <img className="cover" src={`/categories/${c.slug}.webp`} alt={t.name} width="960" height="720" />
           </div>
           </div>
         </section>
