@@ -41,7 +41,7 @@ main > section.tight { padding-block: clamp(16px, 3vw, 32px) }
 .band-navy h2, .band-navy h3 { color: #fff }
 .grid { display: grid; gap: clamp(16px, 2.5vw, 28px) }
 .narrow > * { max-width: 820px }
-.section-head { display: flex; justify-content: space-between; align-items: end; gap: 16px; flex-wrap: wrap; margin-bottom: 20px }
+.section-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; flex-wrap: wrap; margin-bottom: 20px }
 .section-head p { margin: .3rem 0 0; max-width: 680px }
 .eyebrow { display: inline-block; font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--navy); margin-bottom: .6rem }
 .eyebrow::before { content: ""; display: inline-block; width: 22px; height: 4px; margin-right: 10px; vertical-align: middle; background: var(--brand); border-radius: 2px }
