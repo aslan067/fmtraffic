@@ -41,6 +41,86 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://fmtraffic.com/en/products/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/products/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/products/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/products/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/products/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/products/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/de/products/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/products/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/products/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/products/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/products/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/products/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/nl/products/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/products/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/products/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/products/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/products/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/products/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/fr/products/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/products/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/products/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/products/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/products/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/products/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/en/applications/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/applications/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/applications/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/applications/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/applications/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/applications/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/de/applications/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/applications/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/applications/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/applications/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/applications/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/applications/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/nl/applications/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/applications/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/applications/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/applications/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/applications/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/applications/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/fr/applications/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/applications/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/applications/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/applications/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/applications/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/applications/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://fmtraffic.com/en/how-we-work/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/how-we-work/" />
 <xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/how-we-work/" />
@@ -81,6 +161,46 @@
 <priority>0.7</priority>
 </url>
 <url>
+<loc>https://fmtraffic.com/en/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/about/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/about/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/about/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/about/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/de/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/about/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/about/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/about/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/about/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/nl/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/about/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/about/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/about/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/about/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/fr/about/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/about/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/about/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/about/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/about/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/about/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://fmtraffic.com/en/contact/</loc>
 <xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/contact/" />
 <xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/contact/" />
@@ -117,6 +237,86 @@
 <xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/contact/" />
 <xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/contact/" />
 <xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/contact/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/en/legal-notice/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/legal-notice/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/de/legal-notice/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/legal-notice/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/nl/legal-notice/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/legal-notice/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/fr/legal-notice/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/legal-notice/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/legal-notice/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/en/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/privacy/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/privacy/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/privacy/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/privacy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/privacy/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/de/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/privacy/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/privacy/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/privacy/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/privacy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/privacy/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/nl/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/privacy/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/privacy/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/privacy/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/privacy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/privacy/" />
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://fmtraffic.com/fr/privacy/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://fmtraffic.com/en/privacy/" />
+<xhtml:link rel="alternate" hreflang="de" href="https://fmtraffic.com/de/privacy/" />
+<xhtml:link rel="alternate" hreflang="nl" href="https://fmtraffic.com/nl/privacy/" />
+<xhtml:link rel="alternate" hreflang="fr" href="https://fmtraffic.com/fr/privacy/" />
+<xhtml:link rel="alternate" hreflang="x-default" href="https://fmtraffic.com/en/privacy/" />
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

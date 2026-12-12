@@ -1,55 +1,50 @@
 {
-  "heroTitle": "Équipements de sécurité routière pour les acheteurs européens, livrés depuis la Turquie",
-  "heroDesc": "Balises, cônes de signalisation, ralentisseurs, marquage routier et systèmes d'alerte LED. Plus de 500 références certifiées CE, tarifs B2B pour les volumes et marque privée.",
-  "chips": [
-    "Gamme certifiée CE",
-    "Expédié depuis la Turquie",
-    "OEM / Marque privée"
+  "eyebrow": "Fournisseur de sécurité routière · Istanbul, Turquie",
+  "heroTitle": "Équipements de sécurité routière pour les projets européens, livrés depuis la Turquie",
+  "heroDesc": "Balises, cônes, ralentisseurs, barrières, marquage routier et feux d’avertissement pour les collectivités, les entreprises de travaux et les distributeurs. Une gamme certifiée CE de plus de 500 références, des tarifs B2B pour les volumes et la marque privée sur demande.",
+  "quote": "Demander un devis",
+  "browse": "Voir les produits",
+  "trust": [
+    [
+      "500+",
+      "Références dans la gamme"
+    ],
+    [
+      "CE",
+      "Produits certifiés"
+    ],
+    [
+      "99 %",
+      "Livraisons à l’heure"
+    ],
+    [
+      "A.TR",
+      "Union douanière UE–Turquie"
+    ],
+    [
+      "OEM",
+      "Marque privée sur demande"
+    ]
   ],
-  "kpi1": "CE",
-  "kpi1s": "Produits certifiés",
-  "kpi2": "99%",
-  "kpi2s": "Livraison à temps",
-  "kpi3": "500+",
-  "kpi3s": "Références",
-  "productsTitle": "Lignes de produits clés",
-  "productsDesc": "Nos familles de produits les plus demandées. Spécifications et variantes sur demande.",
-  "bullets": [
-    "Produits conformes CE/EN, haute résistance aux UV et aux chocs.",
-    "Union douanière UE–Turquie : pas de droits de douane sur la plupart des produits industriels avec certificat A.TR.",
-    "99 % de livraisons à temps.",
-    "Tarifs B2B et contrats d'approvisionnement pour les volumes.",
-    "Personnalisation de marque : couleur, logo et emballage.",
-    "Documentation CE disponible sur demande."
+  "productsTitle": "Notre gamme",
+  "productsDesc": "Onze gammes de produits pour les chantiers, la modération de la vitesse, le stationnement et la sécurité des sites. Autres tailles, couleurs et variantes sur demande.",
+  "viewRange": "Voir la gamme",
+  "allProducts": "Tous les produits",
+  "appsTitle": "Produits par application",
+  "appsDesc": "Trouvez les gammes adaptées à votre type de projet.",
+  "appsLink": "Toutes les applications",
+  "stepsLink": "Notre fonctionnement en détail",
+  "aboutEyebrow": "À propos de FM Traffic",
+  "aboutTitle": "Un fournisseur turc tourné vers l’Europe",
+  "aboutText": "FM Traffic est la marque internationale de FM Trafik, une entreprise d’équipements de sécurité routière basée à Istanbul. Nous fournissons aux collectivités, entreprises de travaux et distributeurs une gamme certifiée CE de plus de 500 références, livrons 99 % des commandes à l’heure et proposons la marque privée aux distributeurs.",
+  "aboutPoints": [
+    "Documentation CE sur demande",
+    "Livraison EXW Turquie",
+    "Importation sans droits de douane de la plupart des produits industriels avec A.TR",
+    "Couleur, logo et emballage selon vos exigences"
   ],
-  "cards": [
-    {
-      "title": "Balises & Cônes",
-      "desc": "Films hautement rétroréfléchissants, résistance UV, plusieurs types de socles."
-    },
-    {
-      "title": "Ralentisseurs",
-      "desc": "Modules en caoutchouc et TPU, versions renforcées avec réflecteurs."
-    },
-    {
-      "title": "Marquage routier",
-      "desc": "Peintures de marquage à froid et équipements."
-    },
-    {
-      "title": "Signalisation LED",
-      "desc": "Balises LED, feux flash et systèmes d'alerte solaires."
-    },
-    {
-      "title": "Parking & Barrières",
-      "desc": "Bornes de parking, barrières flexibles et systèmes de protection."
-    }
-  ],
-  "contactUs": "Nous contacter",
-  "viewCatalog": "Voir les produits",
-  "whatsapp": "WhatsApp",
-  "email": "Envoyer un e-mail",
-  "whyTitle": "Pourquoi FM Traffic ?",
-  "whyDesc": "FM Traffic est un fournisseur d'équipements de sécurité routière basé en Turquie, au service des collectivités, des entreprises de travaux et des distributeurs. Nous associons une gamme de plus de 500 références certifiées CE, 99 % de livraisons à temps et des tarifs B2B compétitifs pour les volumes.",
-  "ctaTitle": "Prêt à commander ou à demander un devis ?",
-  "footerLine": "© FM Traffic. Fournisseur d'équipements de sécurité routière basé en Turquie."
+  "aboutLink": "En savoir plus",
+  "ctaTitle": "Vous préparez un projet ou réassortissez votre gamme ?",
+  "ctaText": "Envoyez-nous votre liste de produits et les quantités. Nous répondons avec des tarifs B2B et le délai de votre commande.",
+  "whatsapp": "WhatsApp"
 }

@@ -10,7 +10,7 @@ const alt = (langs, path) => ({
 
 export default function sitemap() {
   const entries = LANGS.map((l) => ({ url: `${HOST}/${l}/`, alternates: alt(LANGS, '/'), changeFrequency: 'monthly', priority: l === 'en' || l === 'de' ? 1 : 0.8 }));
-  const subPaths = ['/how-we-work/', '/contact/', ...CATEGORIES.map((c) => `/products/${c.slug}/`)];
+  const subPaths = ['/products/', '/applications/', '/how-we-work/', '/about/', '/contact/', '/legal-notice/', '/privacy/', ...CATEGORIES.map((c) => `/products/${c.slug}/`)];
   for (const path of subPaths) {
     for (const l of PAGE_LANGS) {
       entries.push({ url: `${HOST}/${l}${path}`, alternates: alt(PAGE_LANGS, path), changeFrequency: 'monthly', priority: 0.7 });
