@@ -69,8 +69,10 @@ Germany is the priority market). Every text has en/de/nl/fr versions — keep th
   `components/SiteFooter.jsx` (four columns plus legal links). The language switcher keeps the user on the
   same page via the `paths` prop (`pathsFor(path)` in `lib/site.js`). `components/CtaBand.jsx` is the closing
   navy call-to-action band.
-- Company details: `COMPANY` in `lib/site.js`. Every field is `null` until the business confirms it, and
-  null fields are not rendered (legal notice, about, footer, privacy). Never fill them from other websites.
+- Company details: `COMPANY` in `lib/site.js`. Null fields are not rendered (legal notice, about, footer,
+  privacy). Legal name, address, phone, MERSIS and tax details were taken, at the owner's request, from the
+  About page of trafikgerecleri.com (same company). `registry` (trade registry no.) and `manager` are still
+  null until the business confirms them. Do not fill fields from any other website.
 - Quote form: `components/QuoteForm.jsx` has no backend. It builds a `mailto:` with the request filled in;
   nothing is sent or stored by the site. Keep the privacy page in line if this ever changes.
 - Product photos: `public/products/*.webp` (max 640 px), taken from trafikgerecleri.com with permission.
